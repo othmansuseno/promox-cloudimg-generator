@@ -1,0 +1,8 @@
+proxmox-cloud-image
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
