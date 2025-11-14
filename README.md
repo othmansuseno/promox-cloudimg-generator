@@ -107,6 +107,30 @@ proxmox_host: "192.168.1.100"
 proxmox_user: "root@pam"
 ```
 
+### Batch mode (multiple templates):
+
+Buat file batch (contoh: `batch.txt`) dengan list config files:
+```
+# Ubuntu templates
+configs/ubuntu-22.04.yaml
+configs/ubuntu-20.04.yaml
+
+# Debian templates
+configs/debian-12.yaml
+configs/debian-11.yaml
+```
+
+Jalankan batch:
+```bash
+proxmox-cloud-image -batch batch.txt
+```
+
+**Features:**
+- Process multiple config files sekaligus
+- Max 3 concurrent jobs (parallel)
+- Auto-skip lines yang kosong atau comment (#)
+- Summary report di akhir
+
 ## Cloud Image URLs
 
 ### Ubuntu
