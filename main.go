@@ -20,6 +20,8 @@ type Config struct {
 	ProxmoxHost string `yaml:"proxmox_host"`
 	ProxmoxUser string `yaml:"proxmox_user"`
 	ProxmoxPass string `yaml:"proxmox_pass"`
+	GuestAgent  bool   `yaml:"guest_agent"`
+	Firewall    bool   `yaml:"firewall"`
 }
 
 func main() {
