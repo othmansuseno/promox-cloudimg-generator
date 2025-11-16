@@ -59,7 +59,7 @@ func main() {
 	flag.StringVar(&config.ProxmoxHost, "proxmox-host", "", "Proxmox host (e.g., 192.168.1.100)")
 	flag.StringVar(&config.ProxmoxUser, "proxmox-user", "root@pam", "Proxmox user")
 	flag.StringVar(&config.ProxmoxPass, "proxmox-pass", "", "Proxmox password")
-	flag.BoolVar(&config.GuestAgent, "guest-agent", false, "Enable QEMU guest agent")
+	flag.BoolVar(&config.GuestAgent, "guest-agent", true, "Enable QEMU guest agent")
 	flag.BoolVar(&config.Firewall, "firewall", false, "Enable firewall")
 
 	flag.Parse()
